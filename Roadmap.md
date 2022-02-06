@@ -35,7 +35,7 @@ Each section of the roadmap is a general description of a feature with some desc
 
 - [ ] Users can search for a list of hangzones near them
 - [ ] Users can search a particular area for hangzones
-- [ ] Users can read a hangzones details
+- [ ] :runner: Users can read a hangzones details
 
 ### My Location
 
