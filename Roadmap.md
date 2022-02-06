@@ -7,8 +7,8 @@ We'll say for now that will work in chunks of 6 month blocks. Therefore, the fol
 
 |Mark |Description|
 |---|---|
-|bullet |work not started|
-|check mark |work completed|
+|:bullet: |work not started|
+|:check mark: |work completed|
 |:runner: |on-going work|
 |:muscle: |stretch goal|
 |:red_circle: |missing link|
