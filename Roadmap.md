@@ -33,19 +33,19 @@ Each section of the roadmap is a general description of a feature with some desc
 
 ### Hangzones
 
-- [] Users can search for a list of hangzones near them
-- [] Users can search a particular area for hangzones
-- [] Users can read a hangzones details
+- [ ] Users can search for a list of hangzones near them
+- [ ] Users can search a particular area for hangzones
+- [ ] Users can read a hangzones details
 
 ### My Location
 
-- [] Users should be able to understand their own location
+- [ ] Users should be able to understand their own location
 
 ### Friends
 
-- [] Users should be able to have friends
+- [ ] Users should be able to have friends
 
 ### Hanging
 
-- [] Users can request a hang to friends
-- [] Users can some how communicate with their friends
+- [ ] Users can request a hang to friends
+- [ ] Users can some how communicate with their friends
